@@ -15,7 +15,7 @@ return Application::configure(basePath: dirname(__DIR__))
     )
     ->withMiddleware(function (Middleware $middleware) {
         $middleware->web(replace: [
-            VerifyCsrfToken::class::class => CustomVerifyCsrfToken::class,
+            VerifyCsrfToken::class => CustomVerifyCsrfToken::class,
         ]);
     })
     ->withExceptions(function (Exceptions $exceptions) {
