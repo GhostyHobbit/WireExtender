@@ -17,11 +17,11 @@ return [
 
     'paths' => ['api/*', 'sanctum/csrf-cookie', 'livewire/*'],
 
-    'allowed_methods' => ['POST'],
+    'allowed_methods' => ['POST, GET'],
 
-    'allowed_origins' => ['*'],
+    'allowed_origins' => ['*.test'],
 
-    'allowed_origins_patterns' => ['*'],
+    'allowed_origins_patterns' => [],
 
     'allowed_headers' => ['*'],
 
