@@ -19,7 +19,7 @@ return [
 
     'allowed_methods' => ['POST'],
 
-    'allowed_origins' => ['https://widgettest.test'],
+    'allowed_origins' => ['*'],
 
     'allowed_origins_patterns' => [],
 
